@@ -1,0 +1,36 @@
+{
+  "name": "fawry-checkout-link",
+  "description": "A TypeScript/JavaScript SDK for FawryPay Express Checkout Link integration. Seamlessly integrate FawryPay hosted checkout with automatic signature generation and multi-environment support.",
+  "version": "1.0.2",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "homepage": "https://elsebaey.vercel.app/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mohamed-elsebaey/fawry-checkout-link"
+  },
+  "scripts": {
+    "build": "tsup"
+  },
+  "keywords": [
+    "FawryPay",
+    "FawryPay Checkout Link",
+    "FawryPay Hosted",
+    "Express Checkout",
+    "Payment Gateway",
+    "E-commerce Payment",
+    "Payment Integration"
+  ],
+  "author": "Mohamed Elsebaey",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^22.13.17",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "axios": "^1.12.2"
+  }
+}
